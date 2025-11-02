@@ -9,3 +9,22 @@ dependencies = [
     "python-dotenv>=1.2.1",
     "requests>=2.32.5",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.3",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "C4", "W", "UP", "S", "A", "DTZ", "T10", "EM", "RUF", "SIM", "TRY", "RET", "PTH"]
+ignore = ["PLR2004", "TRY300"]
+
+[tool.ruff.format]
+indent-style = "space"
+
+
+
