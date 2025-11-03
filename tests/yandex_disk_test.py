@@ -2,11 +2,13 @@ from collections.abc import Generator
 from http import HTTPStatus
 from pathlib import Path
 
+import pytest
 import requests
 
 from sync_service.yandex_disk import YandexDisk
 
 
+@pytest.mark.yandex_disk
 class TestYandexDisk:
     def test_with_mocker_fixture(self, mocker: Generator) -> None:
         mock_request = mocker.patch("sync_service.yandex_disk.requests.request")

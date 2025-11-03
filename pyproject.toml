@@ -32,6 +32,10 @@ indent-style = "space"
 python_files = ["test_*.py", "*_test.py"]
 addopts = ["--import-mode=importlib"]
 pythonpath = ["src"]
+markers = [
+    "file_monitor: test FileMonitor class", 
+    "yandex_disk: test YandexDisk class",
+]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**/*.py" = ["S101", "S105", "S106"]
