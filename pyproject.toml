@@ -34,7 +34,7 @@ addopts = ["--import-mode=importlib"]
 pythonpath = ["src"]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**/*.py" = ["S101", "S105"]
+"tests/**/*.py" = ["S101", "S105", "S106"]
 
 
 
