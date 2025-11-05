@@ -1,5 +1,9 @@
+from sync_service.sync_service import SyncService
+
+
 def main():
-    print("Hello from sync-service!")
+    service = SyncService()
+    service.run()
 
 
 if __name__ == "__main__":
